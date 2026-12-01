@@ -2530,3 +2530,27 @@ main { position: relative; }
 #panel-order.area-central-pedido > * {
   position: relative;
 }
+
+
+/* Ko'eju — línea azul luminosa de extremo a extremo bajo el logo AB SYSTEM */
+.topbar {
+  --header-edge: 12px;
+}
+.meta-fields {
+  position: relative;
+}
+.meta-fields::before {
+  content: "";
+  position: absolute;
+  top: -8px;
+  left: calc(-1 * var(--header-edge));
+  right: calc(-1 * var(--header-edge));
+  height: 2px;
+  z-index: 2;
+  pointer-events: none;
+  background: linear-gradient(90deg, #168fe0 0%, #42cfff 24%, #a5efff 50%, #42cfff 76%, #168fe0 100%);
+  box-shadow: 0 0 5px rgba(35, 190, 255, .95), 0 0 12px rgba(35, 190, 255, .62), 0 0 20px rgba(35, 145, 235, .32);
+}
+@media (max-width: 420px) {
+  .topbar { --header-edge: 9px; }
+}
